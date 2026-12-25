@@ -13,7 +13,7 @@ sites:
     url: https://teleportus.ca/api/auth/csrf
     expected_status_code: 200
   - name: LiveKit — Telehealth Signalling
-    url: wss://teleportus-3dn6hb97.canada.rtc.livekit.cloud
+    url: teleportus-3dn6hb97.canada.rtc.livekit.cloud
     check: "tcp-ping"
     port: 443
   - name: Cloudflare Email — SMTP Relay
