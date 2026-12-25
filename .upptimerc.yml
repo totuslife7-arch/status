@@ -22,7 +22,7 @@ sites:
     url: https://teleportus.ca
 
 status-website:
-  baseUrl: /status
+  baseUrl: /
   name: "Totus Life Services — Status"
   logoUrl: https://totuslife.org/logo.png
   introTitle: "**Totus Life Services** — Service Status"
