@@ -12,26 +12,14 @@ sites:
   - name: TelePortUs — Authentication
     url: https://teleportus.ca/api/auth/csrf
     expected_status_code: 200
-  - name: LiveKit — Telehealth Signalling
-    url: teleportus-3dn6hb97.canada.rtc.livekit.cloud
-    check: "tcp-ping"
-    port: 443
-  - name: Cloudflare Email — SMTP Relay
-    url: smtp.mx.cloudflare.net
-    check: "tcp-ping"
-    port: 465
-  - name: totuslife.org — DNS Resolution
-    check: "dns"
-    domain: totuslife.org
-  - name: teleportus.ca — DNS Resolution
-    check: "dns"
-    domain: teleportus.ca
-  - name: totuslife.org — Certificate Expiry
-    check: "certificate"
-    domain: totuslife.org
-  - name: teleportus.ca — Certificate Expiry
-    check: "certificate"
-    domain: teleportus.ca
+  - name: LiveKit — Telehealth
+    url: https://teleportus-3dn6hb97.canada.rtc.livekit.cloud
+  - name: Cloudflare Email — SMTP
+    url: https://smtp.mx.cloudflare.net
+  - name: totuslife.org — Certificate
+    url: https://totuslife.org
+  - name: teleportus.ca — Certificate
+    url: https://teleportus.ca
 
 status-website:
   baseUrl: /status
