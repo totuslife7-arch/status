@@ -1,101 +1,31 @@
-# .upptimerc.yml — Totus Life Services status page
-owner: totuslife7-arch
-repo: status
+# Change these first
+owner: upptime # Your GitHub organization or username, where this repository lives
+repo: upptime # The name of this repository
+
 sites:
-  - name: Totus Life Services — Homepage
-    url: https://totuslife.org
-  - name: TelePortUs — Dashboard
-    url: https://teleportus.ca
-  - name: TelePortUs — Health API
-    url: https://teleportus.ca/api/health
-    expected_status_code: 200
-  - name: TelePortUs — Authentication
-    url: https://teleportus.ca/api/auth/csrf
-    expected_status_code: 200
-  - name: LiveKit — Telehealth Signalling
-    url: wss://teleportus-3dn6hb97.canada.rtc.livekit.cloud
-    check: "tcp-ping"
-    port: 443
-  - name: Cloudflare Email — SMTP Relay
-    url: smtp.mx.cloudflare.net
-    check: "tcp-ping"
-    port: 465
-  - name: totuslife.org — DNS Resolution
-    check: "dns"
-    domain: totuslife.org
-  - name: teleportus.ca — DNS Resolution
-    check: "dns"
-    domain: teleportus.ca
-  - name: totuslife.org — Certificate Expiry
-    check: "certificate"
-    domain: totuslife.org
-  - name: teleportus.ca — Certificate Expiry
-    check: "certificate"
-    domain: teleportus.ca
+  - name: Google
+    url: https://www.google.com
+  - name: Wikipedia
+    url: https://en.wikipedia.org
+  - name: Hacker News
+    url: https://news.ycombinator.com
+  - name: Secret Site
+    url: $SECRET_SITE
 
 status-website:
-  baseUrl: /status
-  name: "Totus Life Services — Status"
-  logoUrl: https://totuslife.org/logo.png
-  introTitle: "**Totus Life Services** — Service Status"
-  introMessage: "Real-time status page for Totus Life Services, TelePortUs, and related infrastructure. All times in Pacific Time (PT)."
+  # Add your custom domain name, or remove the `cname` line if you don't have a domain
+  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
+  cname: demo.upptime.js.org
+  # baseUrl: /your-repo-name
+  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
+  name: Upptime
+  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
+  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
   navbar:
     - title: Status
       href: /
     - title: GitHub
-      href: https://github.com/totuslife7-arch/status
+      href: https://github.com/$OWNER/$REPO
 
-assignees:
-  - totuslife7
-
-skipDeleteIssues: false
-
-i18n:
-  activeIncidents: Active Incidents
-  allSystemsOperational: All Systems Operational
-  incidentReport: "Incident #$NUMBER — $DATE"
-  activeIncidentSummary: "Opened $DATE at $TIME"
-  incidentTitle: "Incident Details"
-  incidentDetails: "Incident #$NUMBER"
-  incidentFixed: "Fixed"
-  incidentOngoing: "Ongoing"
-  incidentOpened: "Opened"
-  incidentClosed: "Closed"
-  incidentSummary: "Summary"
-  incidentDescription: "Details"
-  incidentNotify: "Subscribe to changes"
-  incidentComment: "Add a note (visible on the status page)"
-  incidentFooter: "This incident was created automatically by Upptime. For questions, contact support@totuslife.org."
-  pastIncidents: "Past Incidents"
-  pastIncidentsResolved: "Resolved in $MINUTES minutes"
-  liveStatus: "Live Status"
-  overallUptime: "Overall uptime: $UPTIME"
-  overallUptimeTitle: "Overall uptime"
-  averageResponseTime: "Average response time"
-  responseTimeMs: "$MS ms"
-  responseTimeDay: "Response time by day"
-  responseTimeWeek: "Response time by week"
-  responseTimeMonth: "Response time by month"
-  responseTimeOverall: "Response time overall"
-  responseTimeGraphAlt: "Response time graph"
-  ms: "ms"
-  loading: "Loading…"
-  navGitHub: "GitHub"
-  footer: "Powered by [Upptime](https://upptime.js.org)"
-  rateNames:
-    0: "No issues"
-    1: "Slow response"
-    2: "Partial outage"
-    3: "Major outage"
-  incidentHistory: "Incident History"
-
-user-agent: "TotusLifeStatus/1.0"
-
-workflowSchedule:
-  graphs: "0 0 * * *"
-  responseTime: "0 23 * * *"
-  staticSite: "0 1 * * *"
-  summary: "0 0 * * *"
-  updateTemplate: "0 0 * * *"
-  updates: "0 3 * * *"
-  uptime: "*/5 * * * *"
+# Upptime also supports notifications, assigning issues, and more
+# See https://upptime.js.org/docs/configuration
