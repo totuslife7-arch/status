@@ -95,18 +95,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/smtp.mx.cloudflare.net.ico",
     "slug": "cloudflare-email-smtp",
     "status": "down",
-    "uptime": "45.40%",
-    "uptimeDay": "45.40%",
-    "uptimeWeek": "45.40%",
-    "uptimeMonth": "45.40%",
-    "uptimeYear": "45.40%",
+    "uptime": "0.56%",
+    "uptimeDay": "0.56%",
+    "uptimeWeek": "0.56%",
+    "uptimeMonth": "0.56%",
+    "uptimeYear": "0.56%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-25": 0
+      "2026-12-25": 35
     }
   },
   {
