@@ -14,8 +14,8 @@ sites:
     expected_status_code: 200
   - name: LiveKit — Telehealth
     url: https://teleportus-3dn6hb97.canada.rtc.livekit.cloud
-  - name: Cloudflare Email — SMTP
-    url: https://smtp.mx.cloudflare.net
+  - name: Totus Life — Contact Page
+    url: https://totuslife.org/contact
   - name: totuslife.org — Certificate
     url: https://totuslife.org
   - name: teleportus.ca — Certificate
