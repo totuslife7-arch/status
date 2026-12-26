@@ -22,6 +22,7 @@ sites:
     url: https://teleportus.ca
 
 status-website:
+  cname: status.totuslife.org
   baseUrl: /
   name: "Totus Life Services — Status"
   logoUrl: https://totuslife.org/logo.png
